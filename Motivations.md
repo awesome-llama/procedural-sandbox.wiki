@@ -1,6 +1,6 @@
-This is a major stepping stone building upon many of my previous projects. It is an essential path to many future projects.
+This is a major stepping stone building upon many of my previous projects. It is an essential part of the path to many future projects.
 
-Here are some of the things covered, and is partly why it took so long to complete:
+Here are some of the things covered which are partly why it took so long to complete:
 
 - Exploring ways to generate source textures for future Scratch games, especially 3D games like [The Mast](https://scratch.mit.edu/projects/861541218/).
 - Testing goboscript, which is a programming language that compiles to Scratch.

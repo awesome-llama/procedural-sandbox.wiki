@@ -6,6 +6,17 @@ Welcome to the procedural-sandbox wiki!
 
 ---
 
+## Features
+
+- 3D voxel "canvas" with wrapping on the x and y axes
+- Various generators with lots of customisation
+- Various canvas effects such as mirroring
+- 3D orthographic view mode
+- Pathtracing, along with other shading modes
+- Full support for TextImage, a text-based image format compatible with all my other projects. Images can be encoded/decoded with this online tool: https://awesome-llama.github.io/utils/TextImage
+
+---
+
 The screen consists of a *viewport*, a *side bar*, and a *top bar*. 
 
 The viewport displays the canvas, which may be navigated by clicking and dragging or pressing the WASD keys. Mouse scroll wheel to zoom.

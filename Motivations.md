@@ -13,4 +13,4 @@ Here are some of the things covered which are partly why it took so long to comp
 
 ## Name choice
 
-As usual, I have trouble with giving things names. This project is somewhat vaguely named "Procedural Sandbox" because of the flexibility it provides in procedural generation. It is a bit lacking in the interaction that "sandbox games". There were plans for drawing tools but the performance being poor and challenges deciding on a decent way to interact made it get cut. My original voxel editor was copying from [MagicaVoxel](https://ephtracy.github.io/) and I find the UX to be a bit cumbersome initially.
+As usual, I have trouble with giving things names. This project is somewhat vaguely named "Procedural Sandbox" because of the flexibility it provides in procedural generation. It is a bit lacking in the interaction and possibilities seen "sandbox games". There were plans for drawing tools but the performance being poor and challenges deciding on a decent way to interact made it get cut. My original voxel editor was copying from [MagicaVoxel](https://ephtracy.github.io/) and I find the UX to be a bit cumbersome initially.

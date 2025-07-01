@@ -2,6 +2,8 @@
 
 Welcome to the procedural-sandbox wiki!
 
+![Banner showing various textures generated with the tool](https://raw.githubusercontent.com/awesome-llama/procedural-sandbox/refs/heads/main/banner.png)
+
 ---
 
 The screen consists of a *viewport*, a *side bar*, and a *top bar*. 

@@ -1,13 +1,13 @@
 
 ### [Home](Home)
-### [Motivations](Motivations)
 ### [Canvas](Canvas)
-### [Depositor](Depositor)
+### [Motivations](Motivations)
 ### [Generator Programming Language](Generator-Programming-Language)
 
 ***
 
 **Development**
 
+### [Depositor](Depositor)
 ### [Contributing a Generator](Contributing-a-Generator)
 ### [Timeline](Timeline)

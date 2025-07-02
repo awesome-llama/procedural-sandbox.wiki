@@ -9,4 +9,4 @@ Development of the now-successful project you see here. It began with a migratio
 
 I estimate the time spent to be 200-300 hours. I don't have any exact measurements and it is not clear what should be counted or not. Many of my projects build upon previous and so the work ends up being distributed across many. I'm not counting the time spent developing TextImage and the text renderer.
 
-It was supposed to be a 2-month project, releasing at the end of March. Due to a combination of factors including free time and scope creep, it took over twice as long.
+It was supposed to be a 2-month project, releasing at the end of March. Due to a combination of factors including lack of free time and scope creep, it took over twice as long.

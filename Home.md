@@ -1,4 +1,4 @@
-[**Scratch**](https://scratch.mit.edu/62182952)  |  [**TurboWarp**](https://turbowarp.org/62182952)
+[**Scratch**](https://scratch.mit.edu/projects/62182952)  |  [**TurboWarp**](https://turbowarp.org/62182952)
 
 Welcome to the procedural-sandbox wiki!
 

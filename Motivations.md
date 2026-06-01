@@ -1,6 +1,6 @@
 This is a major stepping stone building upon many of my previous projects. It is an essential part of the path to many future projects.
 
-Here are some of the things covered which are partly why it took so long to complete:
+Here are some of the things covered:
 
 - Exploring ways to generate source textures for future Scratch games, especially 3D games like [The Mast](https://scratch.mit.edu/projects/861541218/).
 - Testing goboscript, which is a programming language that compiles to Scratch.
@@ -15,4 +15,4 @@ Here are some of the things covered which are partly why it took so long to comp
 
 This project is somewhat vaguely named "Procedural Sandbox" because of the flexibility it provides in procedural generation.
 
-It is a bit lacking in the interaction and possibilities seen "sandbox games". There were plans for drawing tools but the performance being poor and challenges deciding on a decent way to interact made it get cut. My original voxel editor was copying from [MagicaVoxel](https://ephtracy.github.io/) and I find the UX to be a bit suboptimal. Something better would be desired.
+It is a bit lacking in the interaction and possibilities seen "sandbox games". There were plans for drawing tools but was cut due to UX challenges and the performance being poor. My original voxel editor was copying from [MagicaVoxel](https://ephtracy.github.io/) and I find its UX to be suboptimal.

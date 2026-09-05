@@ -1,4 +1,4 @@
-The canvas is the 3D cuboid environment of voxels. Its dimensions are given with three variables containing positive integers only: 
+The canvas is the 3D cuboid environment of voxels. Its dimensions are given with three variables containing non-negative integers only: 
 
 * `canvas_size_x`
 * `canvas_size_y`
